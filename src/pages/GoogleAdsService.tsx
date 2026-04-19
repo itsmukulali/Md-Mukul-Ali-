@@ -109,7 +109,7 @@ const GoogleAdsService = () => {
     {
       title: "E-commerce ROAS Scaling",
       description: "Scaled a fashion brand from 2.5x to 6.8x ROAS in 3 months through strategic PMax optimization.",
-      image: "/image/yoowifi january to february performance report.jpg"
+      image: "https://postimg.cc/c654Rc8p"
     },
     {
       title: "Lead Gen Optimization",
